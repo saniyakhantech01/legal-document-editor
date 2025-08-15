@@ -1,0 +1,1696 @@
+.legal-document-editor {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 32px;
+  width: 100vw;
+  height: 100vh;
+  background: #FCFAFF;
+  font-family: 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* nav bar collapsed / default */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 12px;
+  gap: 14px;
+  width: 236px;
+  height: 705px;
+  background: #352442;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+/* Frame 1618873748 - Main content wrapper inside sidebar */
+.sidebar-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0px;
+  gap: 14px;
+  margin: 0 auto;
+  width: 212px;
+  height: 539px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 11 - Sidebar Header */
+.sidebar-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 49px;
+  width: 212px;
+  height: 25px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873760 - Logo Section */
+.logo-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 12px;
+  margin: 0 auto;
+  width: 109px;
+  height: 25px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* vettam logo */
+.logo-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  position: relative;
+}
+
+/* Vector inside vettam logo */
+.logo-vector {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: calc(50% - 16px/2);
+  top: calc(50% - 16px/2 + 0.5px);
+  background: #FCFAFF;
+}
+
+/* Vettam.AI */
+.logo-text {
+  width: 81px;
+  height: 25px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: #FCFAFF;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+/* SidebarSimple - Toggle Button */
+.sidebar-toggle {
+  margin: 0 auto;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+}
+
+/* Vector inside SidebarSimple */
+.toggle-vector {
+  position: absolute;
+  left: 9.37%;
+  right: 9.38%;
+  top: 15.63%;
+  bottom: 15.62%;
+  background: #FCFAFF;
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+}
+
+/* Frame 20 - New Chat Button */
+.new-chat-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 12px;
+  gap: 16px;
+  width: 212px;
+  height: 31px;
+  background: #E07A53;
+  border-radius: 8px;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+  border: none;
+  cursor: pointer;
+}
+
+/* New Chat text */
+.new-chat-text {
+  width: 64px;
+  height: 19px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+  color: #FFFFFF;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Frame 1618874157 - Main sections container (Features, Tools, Chat History) */
+.sidebar-sections-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 8px;
+  width: 212px;
+  height: 250px;
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873825 - Features Section */
+.features-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 8px;
+  gap: 6px;
+  width: 212px;
+  height: 151px;
+  background: #694C80;
+  border-radius: 8px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873832 - Features Label */
+.features-label-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2px 6px;
+  gap: 2px;
+  width: 44px;
+  height: 15px;
+  background: #4F3861;
+  border-radius: 4px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Features text */
+.features-label-text {
+  width: 32px;
+  height: 11px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 11px;
+  color: #E6E4E9;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Frame 20 - Workspace Item */
+.sidebar-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 6px;
+  gap: 12px;
+  width: 196px;
+  height: 24px;
+  border-radius: 4px;
+  flex: none;
+  align-self: stretch;
+  flex-grow: 0;
+  cursor: pointer;
+}
+
+.sidebar-item.active {
+  background: #FFFFFF;
+  border-radius: 8px;
+}
+
+/* Icon within sidebar item */
+.sidebar-item-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  position: relative;
+}
+
+/* Vector within sidebar item icon */
+.sidebar-item-icon-vector {
+  position: absolute;
+  background: #FCFAFF;
+}
+
+.sidebar-item.active .sidebar-item-icon-vector {
+  background: #694C80;
+}
+
+/* Text within sidebar item */
+.sidebar-item-text {
+  width: 152px;
+  height: 16px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #FCFAFF;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.sidebar-item.active .sidebar-item-text {
+  color: #694C80;
+}
+
+/* Specific icon positioning */
+.workspace-icon-vector {
+  left: 15.62%;
+  right: 15.62%;
+  top: 9.38%;
+  bottom: 9.38%;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.research-icon-vector {
+  left: 18.75%;
+  right: 0%;
+  top: 6.25%;
+  bottom: 12.5%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.translate-icon-vector {
+  left: 9.38%;
+  right: 3.13%;
+  top: 9.38%;
+  bottom: 12.5%;
+  width: 12px;
+  height: 8px;
+  border-radius: 1px;
+}
+
+.write-icon-vector {
+  left: 9.38%;
+  right: 6.25%;
+  top: 18.75%;
+  bottom: 18.75%;
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+}
+
+/* Frame 1618873825 - Tools Section */
+.tools-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 8px;
+  gap: 6px;
+  width: 212px;
+  height: 91px;
+  background: #694C80;
+  border-radius: 8px;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873832 - Tools Label */
+.tools-label-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2px 6px;
+  gap: 2px;
+  width: 32px;
+  height: 15px;
+  background: #4F3861;
+  border-radius: 4px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Tools text */
+.tools-label-text {
+  width: 20px;
+  height: 11px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 11px;
+  color: #E6E4E9;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Editor icon vector */
+.editor-icon-vector {
+  left: 12.5%;
+  right: 9.37%;
+  top: 9.38%;
+  bottom: 12.5%;
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+}
+
+/* Bookmarks icon vector */
+.bookmarks-icon-vector {
+  left: 18.75%;
+  right: 18.75%;
+  top: 9.38%;
+  bottom: 9.37%;
+  width: 8px;
+  height: 12px;
+  border-radius: 1px;
+}
+
+/* CHAT HIRTORY Section */
+.chat-history-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 212px;
+  height: 191px;
+  flex: none;
+  order: 3;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873830 - Chat History Label */
+.chat-history-label-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 2px 8px;
+  gap: 4px;
+  width: 212px;
+  height: 20px;
+  background: #4F3861;
+  border-radius: 4px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* ClockCounterClockwise icon */
+.chat-history-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  position: relative;
+}
+
+.chat-history-icon-vector {
+  position: absolute;
+  left: 9.38%;
+  right: 12.52%;
+  top: 12.5%;
+  bottom: 12.5%;
+  background: #FCFAFF;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Chat History text */
+.chat-history-label-text {
+  width: 68px;
+  height: 16px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  color: #E6E4E9;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+/* Frame 1618874055 - Chat History List Container */
+.chat-history-list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 8px;
+  width: 212px;
+  height: 167px;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873276 - Today Header */
+.chat-history-today-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px 8px;
+  gap: 16px;
+  width: 212px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873277 - Today Text and Caret */
+.chat-history-today-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  width: 196px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 1;
+}
+
+/* Today text */
+.chat-history-today-text {
+  margin: 0 auto;
+  width: 34px;
+  height: 16px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #FCFAFF;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* CaretLeft icon */
+.chat-history-caret-icon {
+  margin: 0 auto;
+  width: 12px;
+  height: 12px;
+  transform: matrix(0, -1, -1, 0, 0, 0);
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  position: relative;
+}
+
+.chat-history-caret-vector {
+  position: absolute;
+  left: 15.62%;
+  right: 46.87%;
+  top: 34.38%;
+  bottom: -3.13%;
+  background: #FCFAFF;
+  transform: rotate(90deg);
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
+}
+
+/* Frame 1618874054 - Individual Chat History Entries */
+.chat-history-entries {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 212px;
+  height: 116px;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Chat History Item */
+.chat-history-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 2px 8px;
+  gap: 8px;
+  width: 212px;
+  height: 36px;
+  border-radius: 8px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+  cursor: pointer;
+}
+
+/* Chat History Item Text */
+.chat-history-item-text {
+  width: 172px;
+  height: 32px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #FCFAFF;
+  flex: none;
+  order: 0;
+  flex-grow: 1;
+}
+
+/* DotsThreeVertical icon */
+.chat-history-item-dots-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  position: relative;
+}
+
+.chat-history-item-dots-vector {
+  position: absolute;
+  left: 45.31%;
+  right: 45.31%;
+  top: 18.75%;
+  bottom: 18.75%;
+  background: #FFFFFF;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  box-shadow: 0 4px 0 #FFFFFF, 0 8px 0 #FFFFFF;
+}
+
+/* View more container */
+.view-more-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px 8px;
+  gap: 16px;
+  width: 212px;
+  height: 19px;
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* View more text */
+.view-more-text {
+  width: 69px;
+  height: 19px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+  text-decoration-line: underline;
+  color: #FCFAFF;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  cursor: pointer;
+}
+
+/* Frame 1618873761 - User Profile Section */
+.user-profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px;
+  gap: 4px;
+  margin: 0 auto;
+  width: 212px;
+  height: 68px;
+  background: #4F3861;
+  border-radius: 8px;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873905 - Top row of user profile (avatars, bell) */
+.user-profile-top-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 72px;
+  width: 196px;
+  height: 24px;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873877 - User Avatars */
+.user-profile-avatars {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 4px;
+  margin: 0 auto;
+  width: 56px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.user-avatar-placeholder {
+  width: 16px;
+  height: 16px;
+  background: #FCFAFF;
+  border-radius: 50%;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Frame 1618873865 - Notification Bell */
+.notification-bell-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  gap: 10px;
+  isolation: isolate;
+  margin: 0 auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  position: relative;
+}
+
+.notification-bell-icon-vector {
+  position: absolute;
+  left: 12.5%;
+  right: 12.51%;
+  top: 9.38%;
+  bottom: 9.38%;
+  background: #FCFAFF;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  z-index: 0;
+}
+
+/* Frame 1618873853 - Notification Count */
+.notification-count-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 10px;
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 12px;
+  top: 2px;
+  background: #D3423E;
+  border-radius: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  z-index: 1;
+}
+
+.notification-count-text {
+  width: 10px;
+  height: 12px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 12px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #FCFAFF;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Line 125 - Separator Line */
+.profile-separator {
+  width: 196px;
+  height: 0px;
+  border: 0.4px solid #9F8CAF;
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873745 - User Info Row (profile, settings, question) */
+.user-info-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 16px;
+  width: 196px;
+  height: 20px;
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873744 - User Details Container */
+.user-details-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  margin: 0 auto;
+  width: 118px;
+  height: 20px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+/* Display Picture Variants - User Avatar */
+.user-avatar {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  position: relative;
+}
+
+.user-avatar-background {
+  position: absolute;
+  left: 0%;
+  right: 7.06%;
+  top: 0%;
+  bottom: 7.06%;
+  background: #FCFAFF;
+  border-radius: 7000px;
+  width: 20px;
+  height: 20px;
+}
+
+.user-avatar-image-placeholder {
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+  background: #FCFAFF;
+  border-radius: 282.342px;
+  width: 20px;
+  height: 20px;
+}
+
+/* Ellipse 3741 - Status Dot */
+.user-avatar-status-dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  left: 13px;
+  top: 13px;
+  background: #1C7F46;
+  border-radius: 50%;
+  transform: rotate(180deg);
+}
+
+/* Frame 4 - User Name */
+.user-name-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 4px;
+  width: 90px;
+  height: 19px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.user-name-text {
+  width: 90px;
+  height: 19px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 19px;
+  color: #E6E4E9;
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+/* Frame 1618873830 - Settings and Question Mark Icons */
+.user-settings-icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  margin: 0 auto;
+  width: 40px;
+  height: 16px;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.setting-icon,
+.question-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  position: relative;
+}
+
+.setting-icon-vector {
+  position: absolute;
+  left: 7.74%;
+  right: 10.39%;
+  top: 8.33%;
+  bottom: 8.33%;
+  background: #FCFAFF;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.question-icon-vector {
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  top: 15.62%;
+  bottom: 12.5%;
+  background: #FCFAFF;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 0px;
+  width: 975px;
+  height: 100vh;
+  flex: 1;
+  background: #F2F2F7;
+}
+
+.content-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0px;
+  gap: 757px;
+  width: 975px;
+  height: 48px;
+  border-radius: 16px 16px 0px 0px;
+}
+
+.document-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+  gap: 4px;
+  width: 975px;
+  height: 40px;
+  border-radius: 4px 4px 0px 0px;
+}
+
+.document-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 8px;
+  margin: 0 auto;
+  width: 571px;
+  height: 40px;
+  border-radius: 0px;
+}
+
+.document-title span {
+  width: 419px;
+  height: 24px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #242424;
+}
+
+.info-icon {
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
+
+.info-icon::before {
+  content: 'i';
+  position: absolute;
+  left: 9.38%;
+  right: 9.37%;
+  top: 9.38%;
+  bottom: 9.37%;
+  background: #242424;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #FFFFFF;
+  font-weight: bold;
+}
+
+.document-status {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  width: 72px;
+  height: 24px;
+}
+
+.cloud-check-icon {
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
+
+.cloud-check-icon::before {
+  content: '✓';
+  position: absolute;
+  left: 3.15%;
+  right: 3.12%;
+  top: 15.62%;
+  bottom: 15.62%;
+  background: #908F91;
+  width: 20px;
+  height: 20px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #FFFFFF;
+}
+
+.document-status span {
+  width: 40px;
+  height: 19px;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  color: #908F91;
+}
+
+.header-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  width: 96px;
+  height: 32px;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 4px;
+  width: 96px;
+  height: 32px;
+}
+
+.action-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px;
+  gap: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 24px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.action-btn:hover {
+  background: rgba(105, 76, 128, 0.1);
+}
+
+.action-btn.active {
+  background: #E6DCEF;
+}
+
+.chat-icon,
+.note-icon,
+.dots-icon {
+  width: 16px;
+  height: 16px;
+  position: relative;
+}
+
+.chat-icon::before {
+  content: '';
+  position: absolute;
+  left: 9.38%;
+  right: 9.37%;
+  top: 18.75%;
+  bottom: 6.25%;
+  background: #242424;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.note-icon::before {
+  content: '';
+  position: absolute;
+  left: 12.5%;
+  right: 9.37%;
+  top: 9.37%;
+  bottom: 12.5%;
+  background: #694C80;
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+}
+
+.dots-icon::before {
+  content: '';
+  position: absolute;
+  left: 45.31%;
+  right: 45.31%;
+  top: 18.75%;
+  bottom: 18.75%;
+  background: #694C80;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  box-shadow: 0 4px 0 #694C80, 0 8px 0 #694C80;
+}
+
+.content-tabs {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 8px;
+  width: 975px;
+  height: 35px;
+}
+
+.tab-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 8px;
+  width: 76px;
+  height: 35px;
+  border-radius: 8px 8px 0px 0px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+  text-align: center;
+  color: #7A797B;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: #E6DCEF;
+  border: 0px solid #694C80;
+  color: #694C80;
+  font-weight: 600;
+}
+
+.content-body {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 0px;
+  width: 975px;
+  height: calc(100vh - 200px);
+  flex: 1;
+  position: relative;
+}
+
+.text-editor-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.text-editor-container .pagination-editor {
+  height: 100%;
+  background: #F2F2F7;
+}
+
+.text-editor-container .toolbar {
+  background: #F2EDF7;
+  border-bottom: 1px solid #BBB9BD;
+}
+
+.page-view-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F2F2F7;
+}
+
+.page-view-placeholder {
+  text-align: center;
+  color: #7A797B;
+}
+
+.page-view-placeholder h3 {
+  margin-bottom: 16px;
+  color: #242424;
+}
+
+/* Document Toolbar */
+.document-toolbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  gap: 8px;
+  width: 975px;
+  height: 38px;
+  background: #F2EDF7;
+  border-bottom: 1px solid #BBB9BD;
+}
+
+.toolbar-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 8px;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: 'Avenir Next';
+  font-size: 14px;
+  color: #242424;
+}
+
+.toolbar-btn.active {
+  background: #E6DCEF;
+  border: 1px solid #694C80;
+}
+
+.eye-icon {
+  width: 16px;
+  height: 16px;
+  background: #242424;
+  border-radius: 2px;
+  position: relative;
+}
+
+.eye-icon.crossed::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #D3423E;
+  transform: rotate(45deg);
+}
+
+.zoom-control {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.zoom-select {
+  background: #F2EDF7;
+  border: 1px solid #BBB9BD;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-family: 'Avenir Next';
+  font-size: 14px;
+}
+
+.character-count {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Avenir Next';
+  font-size: 14px;
+  color: #242424;
+}
+
+/* Document Container */
+.document-container {
+  flex: 1;
+  height: 100%;
+  background: #FFFFFF;
+  border-radius: 8px;
+  margin: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.document-view {
+  height: 100%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.page-content {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.page-header {
+  font-family: 'Avenir Next';
+  font-size: 12px;
+  color: #7A797B;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.page-body h1 {
+  font-family: 'Avenir Next';
+  font-size: 24px;
+  font-weight: 600;
+  color: #242424;
+  margin-bottom: 16px;
+}
+
+.page-body p {
+  font-family: 'Avenir Next';
+  font-size: 16px;
+  line-height: 1.6;
+  color: #242424;
+  margin-bottom: 16px;
+}
+
+.page-body ol {
+  font-family: 'Avenir Next';
+  font-size: 16px;
+  line-height: 1.6;
+  color: #242424;
+  padding-left: 20px;
+}
+
+.page-body li {
+  margin-bottom: 8px;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+  width: 245px;
+  height: 100%;
+  background: #FFFFFF;
+  border-radius: 4px;
+  margin: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-tabs {
+  display: flex;
+  flex-direction: row;
+  padding: 8px;
+  gap: 8px;
+  border-bottom: 1px solid #BBB9BD;
+}
+
+.sidebar-tab {
+  padding: 2px 6px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: 'Avenir Next';
+  font-size: 10px;
+  font-weight: 600;
+  color: #7A797B;
+  border-radius: 2px;
+}
+
+.sidebar-tab.active {
+  color: #694C80;
+  border-bottom: 1px solid #694C80;
+}
+
+.thumbnail-container {
+  flex: 1;
+  padding: 8px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.thumbnail-item {
+  width: 135px;
+  height: 160px;
+  background: #FFFFFF;
+  border: 1px solid #A5A4A7;
+  border-radius: 4px;
+  padding: 8px;
+  margin: 0 auto;
+}
+
+.thumbnail-header {
+  font-family: 'Avenir Next';
+  font-size: 10px;
+  font-weight: 600;
+  color: #242424;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.thumbnail-content {
+  font-family: 'Avenir Next';
+  font-size: 8px;
+  line-height: 1.2;
+  color: #242424;
+}
+
+.thumbnail-content p {
+  margin-bottom: 4px;
+}
+
+.thumbnail-content ul {
+  padding-left: 8px;
+  margin: 0;
+}
+
+.thumbnail-content li {
+  margin-bottom: 2px;
+}
+
+/* Bottom Bar */
+.bottom-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  width: 975px;
+  height: 32px;
+  background: #F2EDF7;
+  border-top: 1px solid #BBB9BD;
+}
+
+.bottom-left {
+  display: flex;
+  align-items: center;
+}
+
+.character-count-text {
+  font-family: 'Avenir Next';
+  font-size: 14px;
+  color: #242424;
+}
+
+.bottom-center {
+  display: flex;
+  align-items: center;
+}
+
+.page-navigation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Avenir Next';
+  font-size: 14px;
+  color: #7A797B;
+}
+
+.page-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+
+.page-arrow {
+  width: 18px;
+  height: 18px;
+  background: #E6E4E9;
+  border: 1px solid #FCFAFF;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-family: 'Avenir Next';
+  font-size: 12px;
+  color: #242424;
+}
+
+.page-number {
+  font-family: 'Avenir Next';
+  font-size: 14px;
+  font-weight: 500;
+  color: #242424;
+}
+
+.bottom-right {
+  display: flex;
+  align-items: center;
+}
+
+.ask-vettam {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.ask-input {
+  width: 120px;
+  height: 24px;
+  background: #FCFAFF;
+  border: 1px solid #BBB9BD;
+  border-radius: 12px;
+  padding: 4px 8px;
+  font-family: 'Avenir Next';
+  font-size: 12px;
+  color: #7A797B;
+}
+
+.send-button {
+  width: 22px;
+  height: 22px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paper-plane-icon {
+  width: 14px;
+  height: 14px;
+  background: #908F91;
+  border-radius: 2px;
+  position: relative;
+}
+
+/* Bottom Banner */
+.bottom-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #007AFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  color: #FFFFFF;
+  font-family: 'Avenir Next';
+  font-size: 14px;
+}
+
+.ask-edit-btn {
+  background: #FFFFFF;
+  color: #007AFF;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 12px;
+  font-family: 'Avenir Next';
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.close-btn {
+  background: transparent;
+  color: #FFFFFF;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1200px) {
+  .legal-document-editor {
+    gap: 16px;
+  }
+  
+  .sidebar {
+    width: 200px;
+  }
+  
+  .main-content {
+    width: calc(100vw - 232px);
+  }
+}
+
+@media (max-width: 768px) {
+  .legal-document-editor {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+  }
+  
+  .main-content {
+    width: 100%;
+    height: calc(100vh - 200px);
+  }
+}

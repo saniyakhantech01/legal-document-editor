@@ -1,0 +1,197 @@
+.editor-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.toolbar-section {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 0 4px;
+  border-right: 1px solid #e0e0e0;
+}
+
+.toolbar-section:last-child {
+  border-right: none;
+}
+
+.toolbar-divider {
+  width: 1px;
+  height: 24px;
+  background-color: #e0e0e0;
+  margin: 0 8px;
+}
+
+.toolbar-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: #f8f9fa;
+  color: #495057;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.toolbar-button:hover {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+  color: #212529;
+}
+
+.toolbar-button:active {
+  background-color: #dee2e6;
+  border-color: #6c757d;
+}
+
+.toolbar-button:disabled {
+  background-color: #f8f9fa;
+  color: #adb5bd;
+  cursor: not-allowed;
+  border-color: #e9ecef;
+}
+
+.toolbar-button.is-active {
+  background-color: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+.toolbar-button.is-active:hover {
+  background-color: #1565c0;
+  border-color: #1565c0;
+}
+
+.toolbar-button.primary {
+  width: auto;
+  padding: 0 12px;
+  background-color: #1976d2;
+  color: white;
+  border-color: #1976d2;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.toolbar-button.primary:hover {
+  background-color: #1565c0;
+  border-color: #1565c0;
+}
+
+.toolbar-button.secondary {
+  width: auto;
+  padding: 0 12px;
+  background-color: #6c757d;
+  color: white;
+  border-color: #6c757d;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.toolbar-button.secondary:hover {
+  background-color: #5a6268;
+  border-color: #5a6268;
+}
+
+.toolbar-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #495057;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.toolbar-toggle input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  accent-color: #1976d2;
+}
+
+.toolbar-toggle:hover {
+  color: #212529;
+}
+
+@media (max-width: 768px) {
+  .editor-toolbar {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .toolbar-section {
+    padding: 0 2px;
+    gap: 2px;
+  }
+
+  .toolbar-button {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .toolbar-button.primary,
+  .toolbar-button.secondary {
+    padding: 0 8px;
+    font-size: 11px;
+  }
+
+  .toolbar-toggle {
+    font-size: 11px;
+  }
+
+  .toolbar-divider {
+    margin: 0 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editor-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .toolbar-section {
+    justify-content: center;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+  }
+
+  .toolbar-section:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .toolbar-divider {
+    display: none;
+  }
+
+  .toolbar-button {
+    flex: 1;
+    max-width: 40px;
+  }
+
+  .toolbar-button.primary,
+  .toolbar-button.secondary {
+    flex: 1;
+    max-width: none;
+  }
+}
